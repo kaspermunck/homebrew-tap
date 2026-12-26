@@ -5,13 +5,13 @@
 class Dafcli < Formula
   desc "CLI for querying Datafordeler (Danish grunddata) via GraphQL — MAT, BBR, DAR, DAGI"
   homepage "https://github.com/kaspermunck/dafcli"
-  version "0.1.2"
+  version "0.1.3"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/kaspermunck/dafcli/releases/download/v0.1.2/dafcli_darwin_amd64.tar.gz"
-      sha256 "e9653229490b01f4849d05a8fd8b86433d339d1b2cb39614bf16930bcd033ac4"
+      url "https://github.com/kaspermunck/dafcli/releases/download/v0.1.3/dafcli_darwin_amd64.tar.gz"
+      sha256 "f70c1231510903e2027419ae12df95b2d9df74eb0320c3da9549ffdf26532769"
 
       define_method(:install) do
         bin.install "dafcli"
@@ -19,8 +19,8 @@ class Dafcli < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/kaspermunck/dafcli/releases/download/v0.1.2/dafcli_darwin_arm64.tar.gz"
-      sha256 "b8369cfef08f5048895111999eaf3c63cdddf190db6267bf60ec73261a375b2f"
+      url "https://github.com/kaspermunck/dafcli/releases/download/v0.1.3/dafcli_darwin_arm64.tar.gz"
+      sha256 "480d33ea76f07681ab5bfd9e1f8e620c5a7b18039d2bf3b57fa173c0ca24428c"
 
       define_method(:install) do
         bin.install "dafcli"
@@ -31,16 +31,16 @@ class Dafcli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kaspermunck/dafcli/releases/download/v0.1.2/dafcli_linux_amd64.tar.gz"
-      sha256 "479874d04c00e0f366b7a9868e1b817b8c16dd299444c53cbefed19743668b30"
+      url "https://github.com/kaspermunck/dafcli/releases/download/v0.1.3/dafcli_linux_amd64.tar.gz"
+      sha256 "f01684d95f35b6e410740075531374c6a4b47db896da54721f20375e62cb9d3a"
       define_method(:install) do
         bin.install "dafcli"
         pkgshare.install "skill"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kaspermunck/dafcli/releases/download/v0.1.2/dafcli_linux_arm64.tar.gz"
-      sha256 "e9a7a9346b1a9cae8daa17c37df29663c96fedb5da31726a2ef6d59dbe4d5dd7"
+      url "https://github.com/kaspermunck/dafcli/releases/download/v0.1.3/dafcli_linux_arm64.tar.gz"
+      sha256 "6cb44aa677ddfcc0a76a149438102de968af048037676f16042dcc8ebe1dda16"
       define_method(:install) do
         bin.install "dafcli"
         pkgshare.install "skill"
@@ -49,7 +49,7 @@ class Dafcli < Formula
   end
 
   def caveats
-    <<~EOS
+    <<~'EOS'
       To enable the Claude Code skill, run once:
         mkdir -p ~/.claude/skills && ln -sfn #{opt_pkgshare}/skill ~/.claude/skills/daf
     EOS
