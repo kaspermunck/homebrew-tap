@@ -5,13 +5,13 @@
 class Dafcli < Formula
   desc "CLI for querying Datafordeler (Danish grunddata) via GraphQL — MAT, BBR, DAR, DAGI"
   homepage "https://github.com/kaspermunck/dafcli"
-  version "0.1.4"
+  version "0.1.5"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/kaspermunck/dafcli/releases/download/v0.1.4/dafcli_darwin_amd64.tar.gz"
-      sha256 "43967089be63ac9ad8453e5cde75fcf43cc9078cb8c63e8b58d59ef45d3d78ec"
+      url "https://github.com/kaspermunck/dafcli/releases/download/v0.1.5/dafcli_darwin_amd64.tar.gz"
+      sha256 "2c5f712eefc08907aec218fa8871fb15805b04a184dfe1edea56295d734451b1"
 
       define_method(:install) do
         bin.install "dafcli"
@@ -19,8 +19,8 @@ class Dafcli < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/kaspermunck/dafcli/releases/download/v0.1.4/dafcli_darwin_arm64.tar.gz"
-      sha256 "75b7fc6708b8f07f530c40b47fe6dfcc0a0ffbf8779301392f514c29e1faea19"
+      url "https://github.com/kaspermunck/dafcli/releases/download/v0.1.5/dafcli_darwin_arm64.tar.gz"
+      sha256 "68652597bbced19de69e5fce9682b0c17dd48a455a1c01d098583986a688afc2"
 
       define_method(:install) do
         bin.install "dafcli"
@@ -31,16 +31,16 @@ class Dafcli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kaspermunck/dafcli/releases/download/v0.1.4/dafcli_linux_amd64.tar.gz"
-      sha256 "6888ab2c8e7d91496baddb69f42d40db6d3e751fbcb9481a6a54bea34f540790"
+      url "https://github.com/kaspermunck/dafcli/releases/download/v0.1.5/dafcli_linux_amd64.tar.gz"
+      sha256 "665132190fa40f358dfd705651f93a4fe6b4574ee1d37d1c379c53c82c6f43e3"
       define_method(:install) do
         bin.install "dafcli"
         pkgshare.install "skill"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kaspermunck/dafcli/releases/download/v0.1.4/dafcli_linux_arm64.tar.gz"
-      sha256 "92aa504e4fc572696ffb81bfd58bf416dc231954ab10ba4eebca82ed507f8401"
+      url "https://github.com/kaspermunck/dafcli/releases/download/v0.1.5/dafcli_linux_arm64.tar.gz"
+      sha256 "dff31512bdfb776d3b5adb2d4c93a3659d83e8e42d585e02f2cbb74486af15b0"
       define_method(:install) do
         bin.install "dafcli"
         pkgshare.install "skill"
