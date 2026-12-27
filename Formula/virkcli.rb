@@ -5,13 +5,13 @@
 class Virkcli < Formula
   desc "CLI for querying Danish company data via the official VIRK / CVR API"
   homepage "https://github.com/kaspermunck/virkcli"
-  version "0.3.0"
+  version "0.3.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/kaspermunck/virkcli/releases/download/v0.3.0/virkcli_darwin_amd64.tar.gz"
-      sha256 "d60340fddfaa079f1d595d472eb23c30d4b6f08c263b7fcc50372a042850ca27"
+      url "https://github.com/kaspermunck/virkcli/releases/download/v0.3.1/virkcli_darwin_amd64.tar.gz"
+      sha256 "f7f49eeb84988f4f089e742e1edb94703edd6eed553915463a40c8e09d21be57"
 
       define_method(:install) do
         bin.install "virkcli"
@@ -19,8 +19,8 @@ class Virkcli < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/kaspermunck/virkcli/releases/download/v0.3.0/virkcli_darwin_arm64.tar.gz"
-      sha256 "39aaa4016b0c99bba53128b0be6a2cbddec36aed2183374f0531c8cce913adb5"
+      url "https://github.com/kaspermunck/virkcli/releases/download/v0.3.1/virkcli_darwin_arm64.tar.gz"
+      sha256 "1eaff766867d86d05caa53fc7162d3c209ca19a7c7866adb06c86488a5bb9084"
 
       define_method(:install) do
         bin.install "virkcli"
@@ -31,16 +31,16 @@ class Virkcli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kaspermunck/virkcli/releases/download/v0.3.0/virkcli_linux_amd64.tar.gz"
-      sha256 "c74af232ede036d896ae6ae417f99518a2c684986fc0c8c1007ef7bb6153a38d"
+      url "https://github.com/kaspermunck/virkcli/releases/download/v0.3.1/virkcli_linux_amd64.tar.gz"
+      sha256 "4c1eadce3e4d9ec2ec9f0d60ceca6e96c5cfd72a339b21017c9c5dae4877a7dc"
       define_method(:install) do
         bin.install "virkcli"
         pkgshare.install "skill"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kaspermunck/virkcli/releases/download/v0.3.0/virkcli_linux_arm64.tar.gz"
-      sha256 "416dd90a19249316799c476eb4635e16a0def0ab611692213de2b01949a49d51"
+      url "https://github.com/kaspermunck/virkcli/releases/download/v0.3.1/virkcli_linux_arm64.tar.gz"
+      sha256 "237e9ef259678a2bf5c19b53fd8059c1c357ccad467054c9e5c09a509e3293dd"
       define_method(:install) do
         bin.install "virkcli"
         pkgshare.install "skill"
